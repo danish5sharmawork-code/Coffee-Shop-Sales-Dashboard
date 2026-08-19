@@ -69,7 +69,7 @@ Coffee-Shop-Sales-Dashboard/
 ## 🖼️ Dashboard Preview
 
 
-![Dashboard Preview](Dashboard_preview.png)
+![Dashboard_Preview](Dashboard_preview.png)
 
 
 
